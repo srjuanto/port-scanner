@@ -13,7 +13,7 @@ Backend ini menyediakan **RESTful API** dan **Server-Sent Events (SSE)** untuk p
 ## 🌐 Base URL
 
 **Local Development**: `http://localhost:3000`
-**Production (Vercel)**: `https://your-app.vercel.app`
+**Production (Vercel)**: `https://port-forwarding-test-jyhx.vercel.app/`
 
 ---
 
